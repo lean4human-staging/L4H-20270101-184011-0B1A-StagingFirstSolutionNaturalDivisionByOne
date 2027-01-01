@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human-staging/L4H-20270101-184011-0B1A-StagingFirstSolutionNaturalDivisionByOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5a8edbc39f9c5b1dd392668707cec110bd9fdc7cae853a0d6c50fc89e50b5715",
+      "source": {
+        "revision": "7706067c6998575b6c403ec502ea0539ba40aaa5",
+        "path": "README.md",
+        "sha256": "3b36f2ef6af7cf06246850150cd7e6234fc43acf57ad3fbce850ac922146f47d",
+        "authors": [
+          "Leonardo de Moura"
+        ],
+        "locator": "Lean 4 v4.35.0, Init.Data.Nat.Div.Basic, Nat.div_one, lines 269 through 271",
+        "prior_credit": "The source file credits Leonardo de Moura and already contains a proof of the statement. This staging example makes no priority claim."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every natural number n, the quotient of n by one is n.",
+          "title": "Staging first solution eligibility for natural division by one",
+          "value": "A proved theorem lets us compare template upgrade eligibility before and after a first proof without making a research claim."
+        },
+        "zh": {
+          "statement": "对每个自然数 n，n 除以一的商等于 n。",
+          "title": "预发首解流程验收 自然数除以一的商",
+          "value": "用已知定理检查同一题在首次验收证明前后的模板升级资格。"
+        }
+      }
+    }
+  }
 }

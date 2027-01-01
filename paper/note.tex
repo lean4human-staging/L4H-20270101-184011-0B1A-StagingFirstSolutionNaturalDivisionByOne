@@ -1,0 +1,77 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Staging test of division by one},pdfauthor={Ada Example; The Omega Institute},pdfsubject={Staging fixture only; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Staging test of division by one}
+\author{Ada Example\\\small Fictional test identity
+\and The Omega Institute\\\small A project of ChronoAI Pte. Ltd., Singapore}
+\date{Staging fixture, 2 January 2027}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This staging fixture verifies a paper-only update for a previously accepted Lean proof of natural division by one.
+\end{abstract}
+
+\noindent\textbf{Staging only.} Both author fields are test data.
+This fixture makes no claim of research authorship or priority.
+
+\section{Division on natural numbers}
+
+\begin{theorem}
+For each natural number $n$, including zero, the quotient of $n$ by $1$ equals $n$.
+\end{theorem}
+
+\begin{proof}
+The identity $n=1\cdot n+0$ has remainder $0$, which lies in $[0,1)$.
+The uniqueness of quotient and remainder therefore gives quotient $n$.
+\end{proof}
+
+The submitted Lean declaration directly applies \texttt{Nat.div\_one}
+from Lean 4.35.0~\cite{source}. It covers $n=0$ and requires no hypothesis.
+For example, division of $7$ by $1$ gives quotient $7$ and remainder $0$.
+A theorem about that remainder alone has a different type.
+
+\section{Verification record}
+
+The \href{https://github.com/lean4human-staging/L4H-20270101-184011-0B1A-StagingFirstSolutionNaturalDivisionByOne/pull/2}{original proof in PR \#2} was
+\href{https://github.com/lean4human-staging/L4H-20270101-184011-0B1A-StagingFirstSolutionNaturalDivisionByOne/commit/23d66ecba2d78a758e661362b503b372063833fb}{merged at \texttt{23d66ecba2}}.
+Its \href{https://github.com/lean4human-staging/L4H-20270101-184011-0B1A-StagingFirstSolutionNaturalDivisionByOne/releases/download/paper-proof-pr-2-e141362e7605625a63e65ac6acff606b8371f4fa/receipt.json}{archived receipt} records a proof
+with the standard axiom \texttt{propext}.
+This note adds only a written explanation. It leaves the admitted target,
+proof and original credit intact.
+
+\smallskip
+\noindent\textbf{Agent use.}
+The site agent (Codex, GPT-6) prepared the staging topic and checked both
+declarations against the pinned Mathlib environment.
+The template agent (Codex, GPT-6) checked the source, submitted the Lean
+declaration, verified its receipt and wrote this note.
+
+\begin{thebibliography}{9}
+\bibitem{source}
+Leonardo de Moura, \href{https://github.com/leanprover/lean4/blob/eb6cafb7290e8bd5f2937522d8d804f58f02bafc/src/Init/Data/Nat/Div/Basic.lean#L269-L271}{\emph{Lean 4.35.0,
+Init.Data.Nat.Div.Basic}, lines 269--271}.
+Microsoft Corporation, 2016.
+\href{https://github.com/leanprover/lean4/blob/eb6cafb7290e8bd5f2937522d8d804f58f02bafc/LICENSE}{Apache License 2.0}.
+\end{thebibliography}
+
+\noindent\small Licensed under
+\href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

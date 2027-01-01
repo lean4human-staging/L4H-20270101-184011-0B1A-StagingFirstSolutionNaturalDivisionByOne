@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At n equal to zero the quotient is zero. At n equal to one it is one. Both inputs are included.",
+      "clause": "quotient",
+      "conclusion": "The quotient equals the input n for each natural number, as in the cited declaration.",
+      "definitions": "The slash denotes natural number division and the divisor is the natural numeral one.",
+      "dependencies": "Mathlib imports the Lean core declaration Nat.div_one with the same division and equality.",
+      "hypotheses": "The source imposes no premise on the natural number, and the submitted statement adds none.",
+      "nonvacuity": "Zero and every successor supply concrete inputs. There is no unsatisfiable premise.",
+      "quantifiers": "The universal binder covers every n of type Nat, with zero included as in the source theorem.",
+      "scope_and_credit": "The entire claim is Lean core Nat.div_one, credited in the source to Leonardo de Moura. This is a staging exercise of the first solution workflow.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "7bb12e966acd8360309dd2c5a57f86999b3f22b3d6f883c861df3e7e1e689ca7",
+  "repository": "lean4human-staging/L4H-20270101-184011-0B1A-StagingFirstSolutionNaturalDivisionByOne",
+  "reviewer_operation": "site-review-QuAJzj_8Zom_dUt6RljOfb0PtCvF94j1RZU_b25j_7M",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Lines 269 to 271 of Init.Data.Nat.Div.Basic give Nat.div_one for all natural n. The frozen statement and both submitted translations give the exact quotient n when dividing by one, without exceptions, restrictions, or extra hypotheses. The source already contains a proof.",
+  "source_digest": "3b36f2ef6af7cf06246850150cd7e6234fc43acf57ad3fbce850ac922146f47d",
+  "target_id": "proposition"
+}

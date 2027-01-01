@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For every natural number n, the quotient of n by one is n.",
+      "id": "quotient",
+      "lean_fragment": "∀ n : Nat, n / 1 = n",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-7706067c6998575b6c403ec502ea0539ba40aaa5",
+  "reading": {
+    "en": {
+      "contribution": "Verify that the first accepted proof changes the official upgrade eligibility of the same staging topic.",
+      "credit": "The entire claim is Lean core Nat.div_one, credited in the source to Leonardo de Moura. This is a staging exercise of the first solution workflow.",
+      "motivation": "A proved theorem lets us compare template upgrade eligibility before and after a first proof without making a research claim.",
+      "statement": "For every natural number n, the quotient of n by one is n.",
+      "title": "Staging first solution eligibility for natural division by one"
+    },
+    "zh": {
+      "contribution": "用已知等式对照同一预发题首次验收证明前后的升级条件。",
+      "credit": "Lean 核心库已有该定理和证明，原文件署名 Leonardo de Moura。",
+      "motivation": "用已知定理检查同一题在首次验收证明前后的模板升级资格。",
+      "statement": "对每个自然数 n，n 除以一的商等于 n。",
+      "title": "预发首解流程验收 自然数除以一的商"
+    }
+  },
+  "repository": "lean4human-staging/L4H-20270101-184011-0B1A-StagingFirstSolutionNaturalDivisionByOne",
+  "review_scope": {
+    "boundary_cases": "At n equal to zero the quotient is zero. At n equal to one it is one. Both inputs are included.",
+    "correspondence": {
+      "conclusion": "The quotient equals the input n for each natural number, as in the cited declaration.",
+      "correspondence": "The single n in Nat.div_one is quantified over all natural numbers in the submitted proposition. Both division expressions have fixed divisor one.",
+      "definitions": "The slash denotes natural number division and the divisor is the natural numeral one.",
+      "hypotheses": "The source imposes no premise on the natural number, and the submitted statement adds none.",
+      "reviewer": "site-review-QuAJzj_8Zom_dUt6RljOfb0PtCvF94j1RZU_b25j_7M",
+      "scope": "The entire claim is Lean core Nat.div_one, credited in the source to Leonardo de Moura. This is a staging exercise of the first solution workflow.",
+      "source_statement": "For every natural number n, the quotient of n by one is n."
+    },
+    "dependencies": "Mathlib imports the Lean core declaration Nat.div_one with the same division and equality.",
+    "domains": "The universal binder covers every n of type Nat, with zero included as in the source theorem.",
+    "nonvacuity": "Zero and every successor supply concrete inputs. There is no unsatisfiable premise.",
+    "preparer": "site-publication-7706067c6998575b6c403ec502ea0539ba40aaa5",
+    "reviewer": "site-review-QuAJzj_8Zom_dUt6RljOfb0PtCvF94j1RZU_b25j_7M",
+    "source_sha256": "3b36f2ef6af7cf06246850150cd7e6234fc43acf57ad3fbce850ac922146f47d",
+    "target_digest": "5a8edbc39f9c5b1dd392668707cec110bd9fdc7cae853a0d6c50fc89e50b5715"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Leonardo de Moura"
+    ],
+    "locator": "Lean 4 v4.35.0, Init.Data.Nat.Div.Basic, Nat.div_one, lines 269 through 271",
+    "path": "README.md",
+    "prior_credit": "The source file credits Leonardo de Moura and already contains a proof of the statement. This staging example makes no priority claim.",
+    "revision": "7706067c6998575b6c403ec502ea0539ba40aaa5",
+    "sha256": "3b36f2ef6af7cf06246850150cd7e6234fc43acf57ad3fbce850ac922146f47d"
+  },
+  "source_digest": "3b36f2ef6af7cf06246850150cd7e6234fc43acf57ad3fbce850ac922146f47d",
+  "sources": {
+    "README.md": {
+      "sha256": "3b36f2ef6af7cf06246850150cd7e6234fc43acf57ad3fbce850ac922146f47d"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∀ n : Nat, n / 1 = n\n)\n",
+    "state": "preparing",
+    "target_digest": "5a8edbc39f9c5b1dd392668707cec110bd9fdc7cae853a0d6c50fc89e50b5715"
+  },
+  "target_id": "proposition"
+}

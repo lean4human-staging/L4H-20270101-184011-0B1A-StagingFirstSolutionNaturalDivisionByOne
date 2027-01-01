@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "5a8edbc39f9c5b1dd392668707cec110bd9fdc7cae853a0d6c50fc89e50b5715",
-      "source": {
-        "revision": "7706067c6998575b6c403ec502ea0539ba40aaa5",
-        "path": "README.md",
-        "sha256": "3b36f2ef6af7cf06246850150cd7e6234fc43acf57ad3fbce850ac922146f47d",
-        "authors": [
-          "Leonardo de Moura"
-        ],
-        "locator": "Lean 4 v4.35.0, Init.Data.Nat.Div.Basic, Nat.div_one, lines 269 through 271",
-        "prior_credit": "The source file credits Leonardo de Moura and already contains a proof of the statement. This staging example makes no priority claim."
-      },
       "reading": {
         "en": {
           "statement": "For every natural number n, the quotient of n by one is n.",
@@ -35,7 +23,43 @@
           "title": "预发首解流程验收 自然数除以一的商",
           "value": "用已知定理检查同一题在首次验收证明前后的模板升级资格。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At n equal to zero the quotient is zero. At n equal to one it is one. Both inputs are included.",
+        "correspondence": {
+          "conclusion": "The quotient equals the input n for each natural number, as in the cited declaration.",
+          "correspondence": "The single n in Nat.div_one is quantified over all natural numbers in the submitted proposition. Both division expressions have fixed divisor one.",
+          "definitions": "The slash denotes natural number division and the divisor is the natural numeral one.",
+          "hypotheses": "The source imposes no premise on the natural number, and the submitted statement adds none.",
+          "reviewer": "site-review-QuAJzj_8Zom_dUt6RljOfb0PtCvF94j1RZU_b25j_7M",
+          "scope": "The entire claim is Lean core Nat.div_one, credited in the source to Leonardo de Moura. This is a staging exercise of the first solution workflow.",
+          "source_statement": "For every natural number n, the quotient of n by one is n."
+        },
+        "dependencies": "Mathlib imports the Lean core declaration Nat.div_one with the same division and equality.",
+        "domains": "The universal binder covers every n of type Nat, with zero included as in the source theorem.",
+        "evidence": {
+          "audit_sha256": "30f2fe64e65a7182e2d8ae45d9c55a08586ecda18dfb4953930cb40ef2762a5f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7bb12e966acd8360309dd2c5a57f86999b3f22b3d6f883c861df3e7e1e689ca7"
+        },
+        "nonvacuity": "Zero and every successor supply concrete inputs. There is no unsatisfiable premise.",
+        "preparer": "site-publication-7706067c6998575b6c403ec502ea0539ba40aaa5",
+        "reviewer": "site-review-QuAJzj_8Zom_dUt6RljOfb0PtCvF94j1RZU_b25j_7M",
+        "source_sha256": "3b36f2ef6af7cf06246850150cd7e6234fc43acf57ad3fbce850ac922146f47d",
+        "target_digest": "5a8edbc39f9c5b1dd392668707cec110bd9fdc7cae853a0d6c50fc89e50b5715"
+      },
+      "source": {
+        "authors": [
+          "Leonardo de Moura"
+        ],
+        "locator": "Lean 4 v4.35.0, Init.Data.Nat.Div.Basic, Nat.div_one, lines 269 through 271",
+        "path": "README.md",
+        "prior_credit": "The source file credits Leonardo de Moura and already contains a proof of the statement. This staging example makes no priority claim.",
+        "revision": "7706067c6998575b6c403ec502ea0539ba40aaa5",
+        "sha256": "3b36f2ef6af7cf06246850150cd7e6234fc43acf57ad3fbce850ac922146f47d"
+      },
+      "state": "ready",
+      "target_digest": "5a8edbc39f9c5b1dd392668707cec110bd9fdc7cae853a0d6c50fc89e50b5715"
     }
   }
 }
